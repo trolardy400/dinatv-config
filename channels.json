@@ -1,5 +1,5 @@
 {
-  "unitel": "http://190.181.61.93:8000/play/1909/index.m3u8",
-  "red_uno": "http://186.33.57.100:8000/play/a2h3/index.m3u8",
-  "bolivision": "http://190.181.61.93:8000/play/a00j/index.m3u8"
+  "unitel": "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8",
+  "red_uno": "https://www.dailymotion.com/player/metadata/video/xbzwtyy",
+  "bolivision": "https://cms.redbolivision.tv.bo/api/streaming/session?channel=bolivision_lapaz"
 }
